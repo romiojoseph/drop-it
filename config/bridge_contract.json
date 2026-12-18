@@ -1,0 +1,18 @@
+{
+  "port": 47832,
+  "protocol_scheme": "dropit",
+  "origin": "chrome-extension://njbacdioojppboplflbfjefnnpojaboi/",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsOV0zaCtA246gFSYY99UdHZEheeGC/ga6crql2bqf/1CN9FJAb8BBKdVdlmPcqtnYK2zSRuZ/h2yzXycs8ljdxvDUKPD4RBR2WEW3ClfPKjCZqrbnghwMExrNqvcLFZEBXMsNABHzopOxQhXC7WvIX3v/7eizBm7+B8DwN3/7RNHdiFwf9v4NODDTQIHZb/4yN2eKNdlKpjwphOWCJ7F3QIdxVc8DxzJOPJh+3lhzrpT5/HT9bKwUh+9GYo+HfH0r83WI9BrQkxw2w19nka0VKNTzozkm9zRskfwuhhPVVk6aStK4Oa2kCgDmimszFWpXj0svkZ6mIOfJ5diC7e9yQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:47832/*"
+  ],
+  "shortcut": {
+    "default": "Alt+Shift+D",
+    "description": "Save current tab to Drop"
+  }
+}

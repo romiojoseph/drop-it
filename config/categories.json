@@ -1,0 +1,41 @@
+{
+  "defaultCategory": "unsorted",
+  "categories": [
+    {
+      "key": "unsorted",
+      "label": "Unsorted"
+    },
+    {
+      "key": "notes",
+      "label": "Notes"
+    },
+    {
+      "key": "highlights",
+      "label": "Highlights"
+    },
+    {
+      "key": "links",
+      "label": "Links"
+    },
+    {
+      "key": "articles",
+      "label": "Articles"
+    },
+    {
+      "key": "images",
+      "label": "Images"
+    },
+    {
+      "key": "videos",
+      "label": "Videos"
+    },
+    {
+      "key": "documents",
+      "label": "Documents"
+    },
+    {
+      "key": "audios",
+      "label": "Audios"
+    }
+  ]
+}
